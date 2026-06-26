@@ -1,0 +1,18 @@
+# Entorno virtual
+venv/
+
+# Credenciales (nunca a Git)
+.env
+
+# Modelos entrenados (compartir por Drive)
+models/*.pt
+
+# Imágenes y data pesada
+data/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
